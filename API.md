@@ -35,13 +35,17 @@ Format exemple:
 
 Single feed update, single value
 >[{"name":"lum","data":[{"value":20}]}]
+
 Single feed update, multiple values with time stamp
+
 >[{"name":"lum","data":[
 >   {"value":20,"timestamp":12333338888},
 >   {"value":20,"timestamp":12333338888},
 >   {"value":20,"timestamp":12333338888}
 >   ]}]
+
 Multiple feed update
+
 >[{"name":"lum","data":[""value":"20"]},{"name":"temp",data:["value":"99"}]]
 
 cUrl example with multiple feed update
