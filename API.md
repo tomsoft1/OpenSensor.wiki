@@ -32,7 +32,17 @@ The data field contains a list of data, this list can contains one or more eleme
 Feeds are referenced eith by their ID or by ther name. 
 
 Format exemple:
->[{"name":"lum","data":["value":"20"]},{"name":"temp",data:["value":"99"}]]
 
+Single feed update, single value
+>[{"name":"lum","data":[{"value":20}]}]
+Single feed update, multiple values with time stamp
+>[{"name":"lum","data":[
+>   {"value":20,"timestamp":12333338888},
+>   {"value":20,"timestamp":12333338888},
+>   {"value":20,"timestamp":12333338888}
+>   ]}]
+Multiple feed update
+>[{"name":"lum","data":[""value":"20"]},{"name":"temp",data:["value":"99"}]]
 
+cUrl example with multiple feed update
 > curl -i --header "Accept: application/json" --header "Content-Type: application/json" --header "X-ApiKey: 5707e849499b5fb1037515dac8db1bd1" -X POST -d '[{"name":"lum","value":"20"},{"name":"temp","value":"99"}]' http://localhost:4567/device/536e6066a38184a1ce000001
