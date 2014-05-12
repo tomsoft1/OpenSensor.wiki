@@ -20,4 +20,19 @@ The API Key is available from your  [profile page](http://opensensor.myapp.fr)
 
 ## UPLOAD DATAS
 
+### Post to a device
+
+URL:
+http://localhost:4567/device/<DEVICE_ID>
+
+Content:
+
+An array of related feed measure. For each feed, there must be a either a data: field.
+The data field contains a list of data, this list can contains one or more element.
+Feeds are referenced eith by their ID or by ther name. 
+
+Format exemple:
+>[{"name":"lum","data":["value":"20"]},{"name":"temp",data:["value":"99"}]]
+
+
 > curl -i --header "Accept: application/json" --header "Content-Type: application/json" --header "X-ApiKey: 5707e849499b5fb1037515dac8db1bd1" -X POST -d '[{"name":"lum","value":"20"},{"name":"temp","value":"99"}]' http://localhost:4567/device/536e6066a38184a1ce000001
