@@ -22,7 +22,7 @@ GET URL: http://localhost:4567/device/<DEVICE_ID>
 
 cUrl Example 
 ```shell
-curl -i --header "Accept: application/json" --header "Content-Type: application/json" --header "X-ApiKey: 5707e849499b5fb1037515dac8db1bd1" -X GE567/device/536e6066a38184a1ce000001
+curl -i --header "Accept: application/json" --header "Content-Type: application/json" --header "X-ApiKey: 5707e849499b5fb1037515dac8db1bd1" -X http://localhost:4567/device/536e6066a38184a1ce000001
 ```
 
 ## UPLOAD DATAS
