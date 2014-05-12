@@ -20,4 +20,4 @@ The API Key is available from your  [profile page](http://opensensor.myapp.fr)
 
 ## UPLOAD DATAS
 
-> code
+> curl -i --header "Accept: application/json" --header "Content-Type: application/json" --header "X-ApiKey: 5707e849499b5fb1037515dac8db1bd1" -X POST -d '[{"name":"lum","value":"20"},{"name":"temp","value":"99"}]' http://localhost:4567/device/536e6066a38184a1ce000001
