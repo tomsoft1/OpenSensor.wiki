@@ -56,8 +56,8 @@ Single feed update, multiple values with time stamp
 Multiple feed update
 ```json
 [
-  {"name":"lum" ,"data":[{"value":20]}},
-  {"name":"temp","data":[{"value":99.0]}},
+  {"name":"lum" ,"data":[{"value":  20}]},
+  {"name":"temp","data":[{"value":99.0}]},
   {"name":"door","data":[{"value":true}]},
 
 ]
