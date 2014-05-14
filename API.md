@@ -45,24 +45,23 @@ Format exemple:
 
 Single feed update, single value
 ```json
-[{"name":"lum","data":[{"value":20}]}]
+[{"name":"lum","value":20}]
 ```
 Single feed update, multiple values with time stamp
 
 ```json
 [{"name":"lum","data":[
-   {"value":20,"timestamp":12333338888},
-   {"value":20,"timestamp":12333338888},
-   {"value":20,"timestamp":12333338888}
+   {"value":20,"timeStamp":12333338888},
+   {"value":20,"timeStamp":12333338888},
+   {"value":20,"timeStamp":12333338888}
    ]}]
 ```
-Multiple feed update
+Multiple feed update, single value
 ```json
 [
-  {"name":"lum" ,"data":[{"value":  20}]},
-  {"name":"temp","data":[{"value":99.0}]},
-  {"name":"door","data":[{"value":true}]},
-
+  {"name":"lum" ,"value":  20},
+  {"name":"temp","value":99.0},
+  {"name":"door","value":true},
 ]
 ```
 cUrl example with multiple feed update
