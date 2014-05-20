@@ -96,14 +96,14 @@ In order to decode binary format, you must provide a description of this format.
 
 This description is a JSON description, like this one:
 ```json
-[{'name':"temp",'type':'int'}]
+[{"name":"temp","type":"int"}]
 ```
-We except a two byte value, stored into the temparature sensor
+We except a two byte value, stored into the temperature sensor
 ```json
 [
- {'name':"temp",'type':'int'},
- {'name':"power",'type':'float'},
- {'name':"cell",'type':'uint'}
+ {"name":"temp" ,"type":"int"},
+ {"name":"power","type":"float"},
+ {"name":"cell" ,"type":"uint"}
 ]
 ```
 Here we excpet three value, an int mappend on temp, a float (4 bytes) mappend on power, and an unsinged int (2 bytes) mapped on cell
