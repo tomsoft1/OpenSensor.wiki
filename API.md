@@ -110,9 +110,9 @@ Here we excpet three value, an int mappend on temp, a float (4 bytes) mappend on
 For instance, the last example is the translation of the following C struct for Arduinoe
 ``` c
 struct {
-int name;
-float power;
-uint cell,
+  int name;
+  float power;
+  unsigned int cell,
 }Payload;
 
 ```
@@ -121,16 +121,14 @@ uint cell,
 Complex type like structure can be described.
 
 
-```
-As I wanted to map this to a "Position" object, and not to thre sensors, I ad to add a little bit of definition
 
 ```json
-[{'name':'pos',
-  'type':'position',
-  'struct':[
-   {'name':"lat",'type':'float'},
-   {'name':"lon",'type':'float'},
-   {'name':"alt",'type':'float'}
+[{"name":"pos",
+  "type":"position",
+  "struct":[
+   {"name":"lat","type":"float"},
+   {"name":"lon","type":"float"},
+   {"name":"alt","type":"float"}
   ]
  }
 ]
