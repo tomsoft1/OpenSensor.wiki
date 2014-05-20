@@ -15,6 +15,7 @@ http://api.opensensorcloud.com
 
 To use the API you need to add X-ApiKey in the header with your API KEY.
 The API Key is available from your  [profile page](http://opensensorcloud.com/user/me)
+You can also pass the API_KEY as a parameter of the URL with api_key=<YOUR API KEY>
 
 ## GET DATAS
 
@@ -66,3 +67,71 @@ Multiple feed update, single value
 ```
 cUrl example with multiple feed update
 > curl -i --header "Accept: application/json" --header "Content-Type: application/json" --header "X-ApiKey: 5707e849499b5fb1037515dac8db1bd1" -X POST -d '[{"name":"lum","value":"20"},{"name":"temp","value":"99"}]' http://api.opensensorcloud.com/device/536e6066a38184a1ce000001
+
+### Post to a device using generic type payload (binary)
+
+URL:
+http://api.opensensorcloud.com/device/<DEVICE_ID>/binary
+
+POST DATA:
+datas: the payload that will be decoded by the server
+
+This can be the direct URL called by the Sigfox backend
+
+### Post to a device using sigfox callback (binary)
+
+URL:
+http://api.opensensorcloud.com/device/sigfox
+
+POST DATA:
+datas: the payload that will be decoded by the server
+device: the device number send by Sigfox. Information must be entered on OpenSensorCloud
+signal: optional
+
+This can be the direct URL called by the Sigfox backend
+
+### binary binding description
+
+In order to decode binary format, you must provide a description of this format.
+
+This description is a JSON description, like this one:
+```json
+[{'name':"temp",'type':'int'}]
+```
+We except a two byte value, stored into the temparature sensor
+```json
+[
+ {'name':"temp",'type':'int'},
+ {'name':"power",'type':'float'},
+ {'name':"cell",'type':'uint'}
+]
+```
+Here we excpet three value, an int mappend on temp, a float (4 bytes) mappend on power, and an unsinged int (2 bytes) mapped on cell
+For instance, the last example is the translation of the following C struct for Arduinoe
+``` c
+struct {
+int name;
+float power;
+uint cell,
+}Payload;
+
+```
+
+
+Complex type like structure can be described.
+
+
+```
+As I wanted to map this to a "Position" object, and not to thre sensors, I ad to add a little bit of definition
+
+```json
+[{'name':'pos',
+  'type':'position',
+  'struct':[
+   {'name':"lat",'type':'float'},
+   {'name':"lon",'type':'float'},
+   {'name':"alt",'type':'float'}
+  ]
+ }
+]
+```
