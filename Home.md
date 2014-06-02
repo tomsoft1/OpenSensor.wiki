@@ -2,5 +2,7 @@
 
 Welcome to the OpenSensor wiki!
 
+[DOC](DOC)
+
 [API](API)
 ***
