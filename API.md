@@ -137,7 +137,7 @@ Complex type like structure can be described.
 
 ### Download device measures
 URL:
-http://api.opensensorcloud.com/sensor/<sensorId>/measures?api_key=<API_KEY>
+http://api.opensensorcloud.com/sensor/<SENSOR_ID>/measures
 
 (a callback parameter can be added to be jQuery compatible)
 
