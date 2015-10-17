@@ -141,6 +141,12 @@ http://api.opensensorcloud.com/sensor/'SENSOR_ID'/measures
 
 (a callback parameter can be added to be jQuery compatible)
 
+Options:
+numbers: the number of samples returned  (default, 100_000 )
+page : the page, to be used in conjonction with numbers. For instance, to get numbers between 100 and 200, pages= 1 and numbers = 100, default 0
+startTime: Timestamp in UTC, in the format dd_mm_yyy or dd_mm_yyyy_hh_mm (ex: 18_12_1966_20_12 for 18/12/1966 at 20:12)
+endTime : Timestamp in UTC
+
 Return:
 A json containing the measures for this device, ni the form array of couple timestamp in milliseconds ,value.
 
