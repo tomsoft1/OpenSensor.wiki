@@ -19,7 +19,7 @@ You can also pass the API_KEY as a parameter of the URL with api_key=<YOUR API K
 
 ## GET DATAS
 
-GET URL: http://api.opensensorcloud.com/device/<DEVICE_ID>
+GET URL: http://api.opensensorcloud.com/device/'DEVICE_ID'
 
 cUrl Example 
 ```shell
@@ -34,7 +34,7 @@ curl -i --header "Accept: application/json"
 ### Post to a device
 
 URL:
-http://api.opensensorcloud.com/device/<DEVICE_ID>
+http://api.opensensorcloud.com/device/'DEVICE_ID'
 
 Content:
 
@@ -71,7 +71,7 @@ cUrl example with multiple feed update
 ### Post to a device using generic type payload (binary)
 
 URL:
-http://api.opensensorcloud.com/device/<DEVICE_ID>/binary
+http://api.opensensorcloud.com/device/'DEVICE_ID'/binary
 
 POST DATA:
 datas: the payload that will be decoded by the server
@@ -137,7 +137,7 @@ Complex type like structure can be described.
 
 ### Download device measures
 URL:
-http://api.opensensorcloud.com/sensor/<SENSOR_ID>/measures
+http://api.opensensorcloud.com/sensor/'SENSOR_ID'/measures
 
 (a callback parameter can be added to be jQuery compatible)
 
