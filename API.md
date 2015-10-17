@@ -133,3 +133,26 @@ Complex type like structure can be described.
  }
 ]
 ```
+
+
+### Download device measures
+URL:
+http://api.opensensorcloud.com/sensor/<sensorId>/measures?api_key=<API_KEY>
+
+(a callback parameter can be added to be jQuery compatible)
+
+Return:
+A json containing the measures for this device, ni the form array of couple timestamp in milliseconds ,value.
+
+Example:
+```
+[[1437326019000 , 1609.34],
+ [1437326030000 , 1471.78],
+ [1437326041000 , 1616.52],
+ [1437326052000 , 1617.85],
+ [1437326063000 , 1014.69],
+ [1437326074000 , 171.89],
+ [1437326084000 , 171.53]
+]
+````
+
