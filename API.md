@@ -52,9 +52,9 @@ Single feed update, multiple values with time stamp
 
 ```json
 [{"name":"lum","data":[
-   {"value":20,"timeStamp":12333338888},
-   {"value":20,"timeStamp":12333338888},
-   {"value":20,"timeStamp":12333338888}
+   {"value":20,"time_stamp":12333338888},
+   {"value":20,"time_stamp":12333338888},
+   {"value":20,"time_stamp":12333338888}
    ]}]
 ```
 Multiple feed update, single value
